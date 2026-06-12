@@ -16,4 +16,5 @@
 * **⚡ Ghost-Mode:** Screenshots werden kopiert und **sofort gelöscht**. Foldra behält sie nur für 60 Sekunden in einem versteckten Zwischenlager, damit das Einfügen klappt – danach sind sie komplett weg. Dein Schreibtisch bleibt absolut leer.
 
 ### ⚠️ Wichtiger Hinweis zur Einrichtung
+* **Wenn sich die App nicht öfnnen lässt:** xattr -cr /.... drag and drop die App in das terminal
 * **LibreOffice benötigt:** Für die perfekte Word-zu-PDF-Konvertierung (High-Fidelity) nutzt die App im Hintergrund LibreOffice. Lade dir einfach die kostenlose macOS-Version (Intel oder Apple Silicon) herunter und ziehe sie in deinen Programme-Ordner. Gibt es kein LibreOffice, nutzt die App automatisch ein einfacheres, macOS-internes System als Fallback.
