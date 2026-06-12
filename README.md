@@ -16,4 +16,5 @@
 * **⚡ Ghost-Mode:** Intercepts screenshots, copies them to your clipboard, and **deletes them instantly** from your disk. Foldra safely caches them in a hidden temporary folder for 60 seconds so you can paste them anywhere, then vaporizes them completely.
 
 ### ⚠️ Important Setup Note
+* **If opening the app does not work do this:** xattr -cr /.... drag and drop the app into the terminal
 * **LibreOffice Required:** For perfect Word-to-PDF conversion (High-Fidelity), the app utilizes LibreOffice in the background. Simply download the free macOS version (Intel or Apple Silicon) and drop it into your Applications folder. If LibreOffice is missing, the app automatically switches to a simpler macOS-native fallback system.
